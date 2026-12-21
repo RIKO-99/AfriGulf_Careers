@@ -49,7 +49,7 @@ Prerequisites
 1. Clone the Repository
 
 bash
-git clone https://github.com/RIKO-99/afrigulf-careers.git
+git clone https://github.com/RIKO-99/AfriGulf_Careers.git
 cd afrigulf-careers
 Use code with caution.
 
