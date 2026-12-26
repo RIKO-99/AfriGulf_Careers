@@ -51,6 +51,7 @@ Prerequisites
 bash
 git clone https://github.com/RIKO-99/AfriGulf_Careers.git
 cd afrigulf-careers
+code .
 Use code with caution.
 
 2. Backend Setup
